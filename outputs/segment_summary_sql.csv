@@ -1,0 +1,7 @@
+segment,customers,avg_monetary,total_monetary,pct_customers,pct_revenue
+"New (single order, recent)",31274,133.71,4181518.86,33.5,27.11
+"At Risk (high value, lapsed)",12901,295.13,3807418.66,13.82,24.69
+Champions,10424,345.51,3601576.26,11.17,23.35
+Others,14754,120.62,1779660.42,15.8,11.54
+Lost / Lapsed,22802,72.97,1663810.02,24.42,10.79
+Loyal / Repeat,1203,322.92,388477.55,1.29,2.52

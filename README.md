@@ -25,6 +25,7 @@ Olist's `customer_id` is a surrogate key generated **per order**, not per person
 - `dashboard.html` — **interactive dashboard, open directly in any browser** (no server needed)
 - `outputs/report.pdf` — **3-page PDF report**, stakeholder-ready summary of findings
 - `analysis.py` — full pipeline, reproducible end-to-end (`python analysis.py`)
+- `sql/rfm_analysis.sql` — equivalent RFM segmentation implemented in SQL (CTEs + window functions: `NTILE`, `SUM() OVER()`), DuckDB dialect, portable to PostgreSQL
 - `outputs/customer_rfm.csv` — RFM table, 1 row per customer
 - `outputs/segment_summary.csv` — segment-level rollup (size, avg/total revenue)
 - `outputs/cohort_retention_matrix.csv` — retention % by cohort × months-since-acquisition
